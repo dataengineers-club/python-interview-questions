@@ -9,8 +9,7 @@ Companion repository for the book by [Vincent Charles](#about-the-author) (DataE
 ## Get the book
 
 - Kindle: [Python Interview Questions for Data Engineers](https://www.amazon.com/dp/B0HVN73D97) on Amazon
-- Paperback: coming soon on Amazon.
-<!-- Maintainer: when the paperback is live, replace "coming soon on Amazon." with the paperback link https://www.amazon.com/dp/B0HVMVYS53 -->
+- Paperback: [Python Interview Questions for Data Engineers (paperback)](https://www.amazon.com/dp/B0HVMVYS53) on Amazon
 - Also from DataEngineers.club: [SQL Interview Questions for Data Engineers](https://www.amazon.com/dp/B0HTKHJ41H) on Amazon
 
 ## Python cheat sheets
