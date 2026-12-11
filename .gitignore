@@ -3,5 +3,3 @@
 __pycache__/
 .pytest_cache/
 *.pyc
-# Cheat-sheet PDFs are not stored in this repo (see README, Python cheat sheets)
-cheatsheets/

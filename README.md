@@ -14,7 +14,9 @@ Companion repository for the book by [Vincent Charles](#about-the-author) (DataE
 
 ## Python cheat sheets
 
-The five typographic Python cheat sheets are not stored here. They are printed in the book (Appendix A) and downloadable from the DataEngineers.club cheat sheet hub. Their license is in `LICENSE-cheatsheets`: CC BY-NC-ND 4.0.
+The five cheat sheets from Appendix A of the book are in [`cheatsheets/`](cheatsheets/), as wide PDFs in [Letter](cheatsheets/python-cheat-sheets-letter.pdf) and [A4](cheatsheets/python-cheat-sheets-a4.pdf). They are licensed under CC BY-NC-ND 4.0 (see `LICENSE-cheatsheets`).
+
+They are also available on DataEngineers.club along with cheat sheets for other topics: [dataengineers.club/cheat-sheets/python](https://dataengineers.club/cheat-sheets/python).
 
 ## What is in this repository
 
@@ -24,6 +26,7 @@ The five typographic Python cheat sheets are not stored here. They are printed i
 | `mock_api/` | A deterministic fake API: cursor pages, a scripted 429 with `Retry-After`, 500s, timeouts, repeated pages, and a fake clock. In-process, so the tests need no network |
 | `chapters/` | One `.py` file per problem (the solution printed in the book), a `NOTES.md` where a chapter states its rules, the broken-before variants, the test files from the testing and code-reading problems, and the Q31 take-home mini project |
 | `tests/` | pytest checks: the expected outputs the book prints (`tests/expected/`), the edge cases named in the book |
+| `cheatsheets/` | The five cheat sheets from Appendix A as Letter and A4 PDFs, with a short README |
 | `docs/EDITIONS.md` | Which version of the code matches your copy of the book |
 | `docs/TESTED.md` | The exact interpreter builds and package versions of every recorded test run |
 | `CHANGELOG.md` | Releases and errata |

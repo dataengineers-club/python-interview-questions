@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased (2026-12-10)
+
+- Added `cheatsheets/` with the five cheat sheets from Appendix A as Letter and A4 PDFs (`python-cheat-sheets-letter.pdf`, `python-cheat-sheets-a4.pdf`), as Appendix A says, plus `cheatsheets/README.md` with a link to the DataEngineers.club cheat sheet page. README and `.gitignore` updated to match.
+
 ## Unreleased (review fix pass, 2026-12-05)
 
 - Q29: the printed test file puts the repo root on the import path (runs alone from any folder), compares the report as bytes so `\r\n` is caught, and tests `"user@"` (13 tests).
