@@ -1,0 +1,6 @@
+crash: status 500
+checkpoint: {'cursor': 'c4', 'done': False}
+result: {'pages': 1, 'records': 2, 'dead': 0}
+first params: {'limit': 2, 'cursor': 'c4'}
+store: [1, 2, 3, 5, 6]
+dead: {4: 'bad amount'}

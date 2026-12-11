@@ -1,0 +1,12 @@
+2026-03-01T10:00:00Z user=u2 action=view
+2026-03-01T10:00:01Z action=view user=u1
+2026-03-01T10:00:02Z user=u3 action=click
+
+2026-03-01T10:00:03Z user=u1 action=click
+2026-03-01T10:00:04Z action=heartbeat
+2026-03-01T10:00:05Z user=u2 action=view
+2026-03-01T10:00:06Z user= action=view
+2026-03-01T10:00:07Z user=u4 action=view
+2026-03-01T10:00:08Z user=u3 action=view
+2026-03-01T10:00:09Z user=u1 action=view
+2026-03-01T10:00:10Z user=u5 note=café

@@ -1,0 +1,15 @@
+revenue_by_country:
+  unknown 250.00
+  BR 130.00
+  DE 100.00
+  MX 80.00
+  FR 12.00
+top_customers:
+  c4 200.00
+  c1 130.00
+  c2 100.00
+orders_by_status:
+  cancelled 1
+  new 1
+  paid 9
+  refunded 1

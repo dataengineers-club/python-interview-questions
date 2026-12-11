@@ -1,0 +1,5 @@
+{'read': 7, 'bad': 3, 'written': 4, 'batches': 2}
+{"id": 1, "amount": "12.50"}
+{"id": 2, "amount": "3.00"}
+{"id": 6, "amount": "0"}
+{"id": 7, "amount": "99.99"}

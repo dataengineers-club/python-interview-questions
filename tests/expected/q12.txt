@@ -1,0 +1,6 @@
+good: 7
+line 4: bad_amount
+line 5: bad_order_id
+line 7: missing_customer_id
+line 8: bad_amount
+line 14: wrong_column_count

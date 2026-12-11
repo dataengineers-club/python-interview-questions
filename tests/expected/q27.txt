@@ -1,0 +1,7 @@
+{'fetched': 3, 'hwm': '2026-03-01T10:03:00Z'}
+{'fetched': 0, 'hwm': '2026-03-01T10:03:00Z'}
+{'fetched': 2, 'hwm': '2026-03-01T11:05:00Z'}
+1 paid
+2 refunded
+3 paid
+4 paid

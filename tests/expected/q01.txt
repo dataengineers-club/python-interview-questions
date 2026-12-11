@@ -1,0 +1,3 @@
+add_tag: ['b']
+base: {'db': {'pool': {'size': 5}}}
+new:  {'db': {'pool': {'size': 10}}}

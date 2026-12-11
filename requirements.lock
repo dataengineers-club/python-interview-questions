@@ -1,0 +1,12 @@
+# Exact pins used for the book (resolved 2026-11-30 with uv). Direct: pandas, pyarrow, pytest; the rest are
+# their dependencies. Tested on CPython 3.14.10 and 3.12.15; see docs/TESTED.md.
+iniconfig==2.3.1
+numpy==2.5.5
+packaging==26.4
+pandas==3.1.2
+pluggy==1.7.0
+pyarrow==26.0.1
+pygments==2.21.0
+pytest==9.2.0
+python-dateutil==4.0.0
+tzdata==2026.6

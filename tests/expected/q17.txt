@@ -1,0 +1,3 @@
+rows: 60000
+same output: True
+streaming peak under 10% of load-all: True

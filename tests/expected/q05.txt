@@ -1,0 +1,5 @@
+['order_id', 'customer_id', 'status', 'name', 'status_right']
+[1, 'c1', 'paid', 'Ana', 'active']
+[2, 'c2', 'paid', 'Ben', 'active']
+[2, 'c2', 'paid', 'Ben B.', 'closed']
+[3, 'c9', 'new', None, None]

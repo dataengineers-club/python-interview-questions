@@ -1,0 +1,6 @@
+1 order_id is_int
+1 status one_of
+1 amount in_range
+2 order_id required
+2 status required
+3 amount in_range

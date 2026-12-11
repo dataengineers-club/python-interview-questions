@@ -1,0 +1,6 @@
+customer_id str
+age Int64
+zip str
+signup datetime64[us, UTC]
+csv: age=float64, zip=int64, signup=str
+parquet: age=Int64, zip=str, signup=datetime64[us, UTC]

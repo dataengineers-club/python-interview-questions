@@ -1,0 +1,5 @@
+ order_id customer_id name  matched
+        1          c1  Ana     True
+        2          c2  Ben     True
+        3          c9  NaN    False
+duplicate customer_id values in customers: ['c2']

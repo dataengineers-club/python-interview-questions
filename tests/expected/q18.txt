@@ -1,0 +1,3 @@
+customer_id  orders  revenue  max_order
+         c1       2    12.25       6.75
+         c2       2    12.25      10.00

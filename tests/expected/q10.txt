@@ -1,0 +1,7 @@
+id = 7
+user.name = 'Ana'
+user.address.city = 'Porto'
+user.address.zip = None
+tags = '["new","vip"]'
+items = '[{"qty":2,"sku":"A1"}]'
+meta = None

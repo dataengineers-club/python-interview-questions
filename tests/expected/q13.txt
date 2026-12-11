@@ -1,0 +1,14 @@
+event_id,user_id,score
+1,u1,12
+2,u2,
+4,u4,7
+read: 9
+written: 3
+line 4: bad_type:user_id
+line 6: missing:user_id
+line 7: invalid_json
+line 8: not_object
+line 9: bad_type:event_id
+line 10: bad_type:score
+unknown: debug=1
+unknown: source=2

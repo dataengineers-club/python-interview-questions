@@ -1,0 +1,10 @@
+Ana Silva | ana@example.com | 1234.50
+Ben | ben@example.com | 1234.50
+None | None | 12.5
+Cara | cara@example.com | None
+Dev | None | 99
+invalid_number: 1
+lowercased: 2
+null_token: 2
+number_format: 3
+whitespace: 1

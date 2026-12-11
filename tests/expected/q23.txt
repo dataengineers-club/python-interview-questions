@@ -1,0 +1,7 @@
+country  orders  revenue  avg_order
+     DE   12500 605964.0      48.48
+     US   12500 605938.0      48.48
+     BR   10000 484819.0      48.48
+     MX   10000 484722.0      48.47
+same as full load: True
+vectorized equals apply: True
