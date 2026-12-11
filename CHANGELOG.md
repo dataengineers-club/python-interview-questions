@@ -2,6 +2,7 @@
 
 ## Unreleased (2026-12-10)
 
+- README: added the Kindle link on Amazon (B0HVN73D97). The paperback link follows once that edition is live.
 - Added `cheatsheets/` with the five cheat sheets from Appendix A as Letter and A4 PDFs (`python-cheat-sheets-letter.pdf`, `python-cheat-sheets-a4.pdf`), as Appendix A says, plus `cheatsheets/README.md` with a link to the DataEngineers.club cheat sheet page. README and `.gitignore` updated to match.
 
 ## Unreleased (review fix pass, 2026-12-05)
